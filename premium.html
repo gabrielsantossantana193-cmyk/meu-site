@@ -1,0 +1,1952 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia para Perder Peso</title>
+<style>
+/* --- Geral --- */
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333; }
+header { background: linear-gradient(45deg,#00c6ff,#0072ff); color:#fff; text-align:center; padding:40px 20px; }
+header h1 { margin:0; font-size:2.5em; }
+header p { margin:10px 0 20px; }
+.btn { display:inline-block; background:#00c6ff; color:#fff; padding:12px 25px; border-radius:8px; text-decoration:none; font-weight:bold; }
+.btn:hover { background:#0056cc; }
+nav { background:#0072ff; display:flex; justify-content:center; padding:10px 0; flex-wrap: wrap; }
+nav a { color:#fff; margin:5px 15px; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+section { padding:40px 20px; max-width:1100px; margin:auto; }
+section h2 { text-align:center; color:#0072ff; margin-bottom:20px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.card { background:#fff; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); padding:20px; cursor:pointer; transition:all 0.3s ease; }
+.card h3 { margin-top:0; color:#0072ff; }
+
+/* --- Plano Premium --- */
+.plano { background:#e6f0ff; text-align:center; border-radius:12px; padding:30px; box-shadow:0 4px 10px rgba(0,0,0,0.1); position: relative; }
+.plano h3 { color:#0072ff; margin-bottom:10px; }
+.plano .pix { font-size:1.2em; font-weight:bold; color:#0056cc; background:#d0e7ff; padding:10px; border-radius:8px; display:inline-block; margin:10px 0; }
+.plano input, .plano button { padding:10px; margin-top:10px; border-radius:5px; border:none; }
+.plano input { width:220px; }
+.plano button { background:#00c6ff; color:#fff; font-weight:bold; cursor:pointer; }
+.plano button:hover { background:#0056cc; }
+
+/* --- Tooltip --- */
+.tooltip { visibility: hidden; width: 160px; background-color: #0056cc; color: #fff; text-align: center; border-radius: 6px; padding: 5px 10px; position: absolute; z-index: 1; bottom: -35px; left: 50%; transform: translateX(-50%); opacity: 0; transition: opacity 0.3s; font-size: 0.85em; }
+.tooltip::after { content: ""; position: absolute; top: -5px; left: 50%; transform: translateX(-50%) rotate(180deg); border-width: 5px; border-style: solid; border-color: transparent transparent #0056cc transparent; }
+
+/* --- Conteúdo Premium --- */
+#premiumContent { display:none; margin:40px auto; padding:20px; max-width:1200px; }
+#premiumContent.liberado { display:block; }
+#premiumContent h2 { text-align:center; font-size:2em; color:#0072ff; margin-bottom:25px; }
+#premiumContent .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:20px; }
+#premiumContent .card { background:#fff; border-left:6px solid #0072ff; border-radius:16px; padding:20px; box-shadow:0 3px 8px rgba(0,0,0,0.08); cursor:pointer; transition:all 0.3s ease; }
+#premiumContent .card:hover { transform:translateY(-5px); box-shadow:0 6px 18px rgba(0,0,0,0.15); }
+#premiumContent .card h3 { font-size:1.4em; color:#0072ff; margin:0 0 10px; display:flex; align-items:center; gap:8px; }
+#premiumContent .card .conteudo { max-height:0; overflow:hidden; transition:max-height 0.5s ease, padding 0.3s ease; }
+#premiumContent .card.active .conteudo { max-height:1500px; padding-top:10px; }
+#premiumContent .card h4 { margin:15px 0 8px; font-size:1.1em; color:#333; border-bottom:1px solid #eee; padding-bottom:4px; display:flex; align-items:center; gap:6px; }
+#premiumContent .card ul { list-style:none; padding:0; margin:8px 0 12px 0; }
+#premiumContent .card ul li { padding-left:22px; position:relative; margin-bottom:6px; line-height:1.5em; }
+#premiumContent .card ul li::before { content:"✔"; position:absolute; left:0; color:#0072ff; font-size:0.9em; }
+#premiumContent .card p { margin:8px 0; line-height:1.5em; color:#444; }
+
+/* --- Footer --- */
+footer { background:#0072ff; color:#fff; text-align:center; padding:20px; margin-top:40px; }
+footer input, footer button { padding:10px; border:none; border-radius:5px; }
+footer input { width:220px; }
+footer button { background:#00c6ff; color:#fff; cursor:pointer; font-weight:bold; }
+footer button:hover { background:#0056cc; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Guia Completo para Perder Peso</h1>
+  <p>Treinos, Dietas e Dicas para uma vida mais saudável</p>
+  <a href="#plano" class="btn">Aderir ao Plano Premium</a>
+</header>
+
+<nav>
+  <a href="#treinos">Treinos</a>
+  <a href="#dietas">Dietas</a>
+  <a href="#dicas">Dicas</a>
+  <a href="#plano">Plano Premium</a>
+</nav>
+
+ <!-- Treinos Grátis Extras -->
+<section id="treinos-extras">
+  <h2>🏋️ Treinos </h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>🤸 Flexibilidade e Mobilidade</h3>
+      <p>Melhore amplitude de movimento:</p>
+      <ul>
+        <li>🧘 Alongamentos dinâmicos</li>
+        <li>🏃 Mobilidade de quadril</li>
+        <li>🤲 Exercícios de punho e ombro</li>
+      </ul>
+      <p>💡 Dica: Faça 10 minutos antes do treino principal.</p>
+      <p>🔒 + Sequências completas no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🏃 Corrida Avançada</h3>
+      <p>Para resistência e velocidade:</p>
+      <ul>
+        <li>🏃‍♂️ Corrida intervalada</li>
+        <li>⚡ Sprints curtos</li>
+        <li>❤️ Resistência cardiovascular</li>
+      </ul>
+      <p>💡 Dica: Combine corridas longas e curtas na semana.</p>
+      <p>🔒 + Programas detalhados no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🏋️ Treino de Core</h3>
+      <p>Fortaleça abdômen e lombar:</p>
+      <ul>
+        <li>🧘 Prancha frontal e lateral</li>
+        <li>🔄 Abdominais bicicleta</li>
+        <li>🏋️‍♂️ Elevação de pernas</li>
+      </ul>
+      <p>💡 Dica: Faça 3 séries de 15-20 repetições.</p>
+      <p>🔒 + Rotinas completas no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🥾 Treino de Escadas</h3>
+      <p>Queime calorias e tonifique pernas:</p>
+      <ul>
+        <li>🏃 Subida de escadas</li>
+        <li>🔁 Step-up lateral</li>
+        <li>🤸 Agachamento com salto</li>
+      </ul>
+      <p>💡 Dica: Comece com 10 minutos e aumente gradualmente.</p>
+      <p>🔒 + Treinos avançados no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🧘 Relaxamento e Respiração</h3>
+      <p>Reduza estresse e melhore sono:</p>
+      <ul>
+        <li>🌬️ Respiração profunda</li>
+        <li>🤲 Meditação guiada</li>
+        <li>🧘 Yoga leve</li>
+      </ul>
+      <p>💡 Dica: Faça à noite para relaxar antes de dormir.</p>
+      <p>🔒 + Sequências completas no Premium</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Dietas -->
+<section id="dietas-extras">
+  <h2>🥗 Dietas</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>🍳 Café da Manhã Proteico</h3>
+      <p>Comece o dia cheio de energia:</p>
+      <ul>
+        <li>🥚 Ovos cozidos ou omelete</li>
+        <li>🥛 Iogurte natural</li>
+        <li>🍌 Frutas frescas</li>
+      </ul>
+      <p>💡 Dica: Inclua proteína para aumentar saciedade.</p>
+      <p>🔒 + Cardápios completos no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🥕 Vegetais Coloridos</h3>
+      <p>Ricos em vitaminas e fibras:</p>
+      <ul>
+        <li>🥦 Brócolis</li>
+        <li>🥕 Cenoura</li>
+        <li>🌶️ Pimentão</li>
+        <li>🥬 Espinafre</li>
+      </ul>
+      <p>💡 Dica: Varie cores para mais nutrientes.</p>
+      <p>🔒 + Receitas detalhadas no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🥤 Smoothies Saudáveis</h3>
+      <p>Refresque-se e nutra-se:</p>
+      <ul>
+        <li>🍓 Morango + 🍌 Banana + 🥛 Leite ou bebida vegetal</li>
+        <li>🥬 Espinafre ou couve</li>
+        <li>🥜 Sementes de chia ou linhaça</li>
+      </ul>
+      <p>💡 Dica: Ideal para pós-treino ou lanche.</p>
+      <p>🔒 + Receitas completas no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🥩 Proteínas Magras</h3>
+      <p>Para construção muscular:</p>
+      <ul>
+        <li>🐔 Peito de frango</li>
+        <li>🥩 Carne magra</li>
+        <li>🐟 Peixes como salmão ou tilápia</li>
+      </ul>
+      <p>💡 Dica: Combine com vegetais e carboidrato integral.</p>
+      <p>🔒 + Cardápios detalhados no Premium</p>
+    </div>
+
+    <div class="card">
+      <h3>🥔 Carboidratos Inteligentes</h3>
+      <p>Energia de forma saudável:</p>
+      <ul>
+        <li>🍚 Arroz integral</li>
+        <li>🥔 Batata-doce</li>
+        <li>🥖 Pão integral</li>
+      </ul>
+      <p>💡 Dica: Prefira carboidratos complexos no pré-treino.</p>
+      <p>🔒 + Programas completos no Premium</p>
+    </div>
+
+  </div>
+</section>
+<!-- Dicas  -->
+<section id="dicas">
+  <h2>💡 Dicas </h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🛌 Durma Bem</h3>
+      <img src="https://images.pexels.com/photos/935777/pexels-photo-935777.jpeg?auto=compress&cs=tinysrgb&h=180&w=300" alt="Sono">
+      <p>O sono regula hormônios e auxilia no emagrecimento:</p>
+      <ul>
+        <li>8 horas de sono</li>
+        <li>Evite telas antes de dormir</li>
+        <li>Ambiente silencioso e escuro</li>
+      </ul>
+      <p>+ Rotinas detalhadas no Premium.</p>
+      <button>🔒 Acesse o Premium</button>
+    </div>
+
+    <div class="card">
+      <h3>😌 Controle o Estresse</h3>
+      <img src="https://images.pexels.com/photos/4056536/pexels-photo-4056536.jpeg?auto=compress&cs=tinysrgb&h=180&w=300" alt="Estresse">
+      <p>Relaxar ajuda a controlar a fome emocional:</p>
+      <ul>
+        <li>Meditação diária</li>
+        <li>Exercícios respiratórios</li>
+        <li>Passeios ao ar livre</li>
+      </ul>
+      <p>+ Técnicas no Premium.</p>
+      <button>🔒 Acesse o Premium</button>
+    </div>
+
+    <div class="card">
+      <h3>📅 Consistência</h3>
+      <img src="https://images.pexels.com/photos/3931340/pexels-photo-3931340.jpeg?auto=compress&cs=tinysrgb&h=180&w=300" alt="Consistência">
+      <p>Disciplina e rotina trazem resultados duradouros:</p>
+      <ul>
+        <li>Planejamento semanal</li>
+        <li>Acompanhe seu progresso</li>
+        <li>Mantenha metas realistas</li>
+      </ul>
+      <p>+ Programas de acompanhamento no Premium.</p>
+      <button>🔒 Acesse o Premium</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- Plano Premium -->
+<section id="plano">
+  <h2>Plano Premium</h2>
+  <div class="plano">
+    <h3>Acesso Exclusivo</h3>
+    <p>Treinos avançados, cardápios completos e suporte dedicado.</p>
+    <p class="pix">Assinatura: <strong>R$30,00/mês</strong><br>Pagamento via PIX</p>
+    <p>Chave PIX: <strong id="pixKey">21993580941</strong></p>
+    <button id="copyBtn" onclick="copyPix()">Copiar Chave PIX
+      <span class="tooltip" id="tooltip">Chave PIX copiada!</span>
+    </button>
+    <br><br>
+    <input type="password" id="senha" placeholder="Digite a senha que ira recebeu após o pagamento">
+    <button type="button" onclick="liberarPremium()">Liberar Acesso</button>
+  </div>
+</section>
+
+<!-- Conteúdo Premium Completo -->
+<section id="premiumContent">
+  <h2>🎯 Conteúdo Premium</h2>
+  <div class="grid">
+
+    <!-- 20 Refeições Fit -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🥗 20 Refeições Fit</h3>
+      <div class="conteudo">
+        <h4>🥞 Café da Manhã</h4>
+        <ul>
+          <li>Omelete de claras com espinafre e queijo cottage</li>
+          <li>Iogurte natural com granola e frutas vermelhas</li>
+          <li>Panqueca de aveia e banana</li>
+          <li>Smoothie de proteína (banana, morango e whey)</li>
+          <li>Tapioca com peito de peru e queijo branco</li>
+        </ul>
+        <h4>🍗 Almoço</h4>
+        <ul>
+          <li>Frango grelhado com arroz integral e brócolis</li>
+          <li>Salmão assado com quinoa e aspargos</li>
+          <li>Tilápia com batata-doce e abobrinha refogada</li>
+          <li>Carne magra cozida com lentilha e couve</li>
+          <li>Omelete de legumes + pão integral</li>
+        </ul>
+        <h4>🌙 Jantar</h4>
+        <ul>
+          <li>Frango desfiado com salada de grão-de-bico</li>
+          <li>Salada de atum com ovo e abacate</li>
+          <li>Sopa de legumes com frango e aveia</li>
+          <li>Camarão com abobrinha e arroz integral</li>
+          <li>Hambúrguer de frango com purê de couve-flor</li>
+        </ul>
+        <h4>🥜 Lanches</h4>
+        <ul>
+          <li>Mix de castanhas e frutas secas</li>
+          <li>Maçã com pasta de amendoim natural</li>
+          <li>Bolinho de aveia e banana assado</li>
+          <li>Iogurte grego com chia e mel</li>
+          <li>Palitinhos de cenoura com homus</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Água Ideal -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>💧 Água Ideal</h3>
+      <div class="conteudo">
+        <h4>👨‍👩‍👧 Adultos</h4>
+        <ul>
+          <li>Homens: ~3,7 litros/dia</li>
+          <li>Mulheres: ~2,7 litros/dia</li>
+        </ul>
+        <h4>🏃 Atletas</h4>
+        <ul>
+          <li>4–6 litros/dia (dependendo do suor e clima)</li>
+        </ul>
+        <h4>👴 Idosos</h4>
+        <ul>
+          <li>2–2,5 litros/dia, mesmo sem sede</li>
+        </ul>
+        <h4>💡 Dicas Práticas</h4>
+        <ul>
+          <li>Beba 1 copo de água ao acordar</li>
+          <li>Tenha sempre uma garrafa por perto</li>
+          <li>Urina clara = hidratação ok</li>
+          <li>Inclua frutas ricas em água (melancia, pepino, laranja)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Treino Semanal -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🏋‍♂ Treino Semanal</h3>
+      <div class="conteudo">
+        <h4>📅 Segunda – Pernas + Core</h4>
+        <ul>
+          <li>Agachamento livre – 4x8</li>
+          <li>Leg press – 3x10</li>
+          <li>Stiff – 3x12</li>
+          <li>Prancha – 3x60s</li>
+          <li>15 min fartlek (1 min rápido / 2 min leve)</li>
+        </ul>
+        <h4>📅 Terça – Peito, Ombro e Tríceps</h4>
+        <ul>
+          <li>Supino reto – 4x8</li>
+          <li>Desenvolvimento militar – 4x8</li>
+          <li>Tríceps pulley – 3x12</li>
+          <li>Cardio: fartlek leve</li>
+        </ul>
+        <h4>📅 Quarta – Descanso Ativo</h4>
+        <p>Caminhada leve, yoga ou mobilidade.</p>
+        <h4>📅 Quinta – Costas e Bíceps</h4>
+        <ul>
+          <li>Puxada frente – 4x8</li>
+          <li>Remada curvada – 4x8</li>
+          <li>Rosca direta – 3x12</li>
+          <li>15 min fartlek (30s sprint / 90s trote)</li>
+        </ul>
+        <h4>📅 Sexta – Full Body</h4>
+        <ul>
+          <li>Kettlebell swing – 3x15</li>
+          <li>Burpees – 3x12</li>
+          <li>Pull-up – 3x máximo</li>
+          <li>15–20 min fartlek variado</li>
+        </ul>
+        <h4>📅 Sábado – Corrida Longa</h4>
+        <p>30–50 min corrida alternando ritmo (fartlek).</p>
+        <h4>📅 Domingo – Descanso</h4>
+        <p>Alongamento e hidratação.</p>
+      </div>
+    </div>
+
+    <!-- Treino de Alta Performance -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🔥 Treino de Alta Performance</h3>
+      <div class="conteudo">
+        <h4>💪 Dia 1 – Peito, Ombro e Tríceps + HIIT</h4>
+        <ul>
+          <li>Supino reto – 4x8</li>
+          <li>Supino inclinado – 3x10</li>
+          <li>HIIT: 30s corrida intensa / 30s caminhada (10x)</li>
+        </ul>
+        <h4>🏃 Dia 2 – Pernas e Core</h4>
+        <ul>
+          <li>Agachamento – 4x8</li>
+          <li>Stiff – 3x12</li>
+          <li>Prancha – 3x60s</li>
+        </ul>
+        <h4>💪 Dia 3 – Costas e Bíceps + HIIT</h4>
+        <ul>
+          <li>Remada curvada – 4x8</li>
+          <li>Rosca direta – 3x12</li>
+          <li>HIIT: burpees 20s / descanso 40s (10x)</li>
+        </ul>
+        <h4>⚡ Dia 4 – Full Body Explosivo</h4>
+        <ul>
+          <li>Kettlebell swing – 3x15</li>
+          <li>Thrusters – 3x10</li>
+          <li>Sprints 100m x6</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Treino de Força -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🏋 Treino de Força</h3>
+      <div class="conteudo">
+        <h4>📌 Estrutura</h4>
+        <ul>
+          <li>3–5 séries</li>
+          <li>3–8 repetições</li>
+          <li>Descanso: 2–3 min</li>
+        </ul>
+        <h4>💪 Full Body</h4>
+        <ul>
+          <li>Agachamento – 4x5</li>
+          <li>Supino reto – 4x5</li>
+          <li>Deadlift – 3x5</li>
+          <li>Barra fixa – 3x6–8</li>
+        </ul>
+        <h4>⬆ Progressão</h4>
+        <p>Aumente a carga em 2,5–5% quando atingir reps máximas com boa forma.</p>
+      </div>
+    </div>
+
+    <!-- Horas de Sono -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>😴 Horas de Sono</h3>
+      <div class="conteudo">
+        <h4>🛌 Recomendações</h4>
+        <ul>
+          <li>Adultos: 7–9 horas por noite</li>
+          <li>Adolescentes: 8–10 horas</li>
+          <li>Crianças: 9–12 horas</li>
+        </ul>
+        <h4>💡 Benefícios</h4>
+        <ul>
+          <li>Regula hormônios da fome e saciedade</li>
+          <li>Melhora recuperação muscular</li>
+          <li>Fortalece sistema imunológico</li>
+          <li>Aumenta energia e foco durante o dia</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Suplementação -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>💊 Suplementação</h3>
+      <div class="conteudo">
+        <h4>🏋 Creatina</h4>
+        <ul>
+          <li>Aumenta força e potência em treinos de alta intensidade</li>
+          <li>Melhora a recuperação muscular</li>
+          <li>Auxilia no ganho de massa magra</li>
+          <li>Dosagem: 3–5g por dia</li>
+        </ul>
+        <h4>🥛 Whey Protein</h4>
+        <ul>
+          <li>Suporte na recuperação e crescimento muscular</li>
+          <li>Fonte prática de proteína de alto valor biológico</li>
+          <li>Ajuda na síntese proteica pós-treino</li>
+          <li>Dosagem: 20–30g por porção</li>
+        </ul>
+        <h4>💊 Multivitamínicos</h4>
+        <ul>
+          <li>Fornece vitaminas e minerais essenciais</li>
+          <li>Auxilia no funcionamento do metabolismo e imunidade</li>
+          <li>Complementa deficiências nutricionais</li>
+          <li>Tomar conforme orientação do fabricante</li>
+        </ul>
+        <h4>🥤 BCAA</h4>
+        <ul>
+          <li>Reduz fadiga muscular durante treinos intensos</li>
+          <li>Auxilia na preservação da massa magra</li>
+          <li>Estimula síntese proteica</li>
+        </ul>
+        <h4>🥑 Ômega-3</h4>
+        <ul>
+          <li>Anti-inflamatório natural</li>
+          <li>Melhora saúde cardiovascular</li>
+          <li>Auxilia na função cerebral e recuperação muscular</li>
+        </ul>
+        <h4>💪 Pré-treinos</h4>
+        <ul>
+          <li>Fornecem energia e foco para treinos intensos</li>
+          <li>Podem melhorar força e resistência</li>
+          <li>Consumir 20–30 minutos antes do treino</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Frutas Menos Calóricas -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🍏 Frutas Menos Calóricas</h3>
+      <div class="conteudo">
+        <h4>Ranking por 100g</h4>
+        <ul>
+          <li>🍉 Melancia – 30 kcal</li>
+          <li>🍓 Morango – 32 kcal</li>
+          <li>🍑 Pêssego – 39 kcal</li>
+          <li>🍊 Laranja – 47 kcal</li>
+          <li>🍍 Abacaxi – 50 kcal</li>
+          <li>🍏 Maçã – 52 kcal</li>
+          <li>🍐 Pera – 57 kcal</li>
+          <li>🥭 Manga – 60 kcal</li>
+          <li>🍇 Uva – 69 kcal</li>
+          <li>🍌 Banana – 89 kcal</li>
+        </ul>
+        <h4>💡 Dicas</h4>
+        <ul>
+          <li>Prefira frutas in natura, sem adição de açúcar</li>
+          <li>Inclua em lanches entre refeições para maior saciedade</li>
+          <li>Combine frutas com proteína ou gordura saudável para equilibrar a glicemia</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Exposição ao Sol -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>☀ Exposição ao Sol</h3>
+      <div class="conteudo">
+        <h4>⏱ Quantidade Recomendada</h4>
+        <ul>
+          <li>Adultos: 10–20 minutos por dia, 3–5 vezes por semana</li>
+          <li>Crianças e adolescentes: 15–30 minutos por dia</li>
+          <li>Evite horários de sol intenso (10h–16h)</li>
+        </ul>
+        <h4>💡 Benefícios</h4>
+        <ul>
+          <li>Estimula produção de vitamina D, essencial para ossos e músculos</li>
+          <li>Melhora humor e reduz risco de depressão</li>
+          <li>Fortalece o sistema imunológico</li>
+          <li>Regula ritmo circadiano e melhora qualidade do sono</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Jejum Intermitente -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>⏳ Jejum Intermitente</h3>
+      <div class="conteudo">
+        <h4>📌 Modelos Populares</h4>
+        <ul>
+          <li>16/8: jejum de 16h e alimentação em 8h</li>
+          <li>5:2: comer normalmente 5 dias e reduzir calorias 2 dias</li>
+        </ul>
+        <h4>💡 Benefícios</h4>
+        <ul>
+          <li>Redução de gordura corporal</li>
+          <li>Melhora sensibilidade à insulina</li>
+          <li>Facilita disciplina alimentar</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Mindful Eating -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🧘 Mindful Eating</h3>
+      <div class="conteudo">
+        <ul>
+          <li>Comer prestando atenção na fome real e na saciedade</li>
+          <li>Evitar distrações como celular ou TV durante refeições</li>
+          <li>Reduz compulsão e exageros emocionais</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Alimentos Funcionais -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>🥦 Alimentos Funcionais</h3>
+      <div class="conteudo">
+        <ul>
+          <li>Fibras: aveia, chia, linhaça, feijão – aumentam saciedade</li>
+          <li>Proteínas magras: frango, peixe, ovos – ajudam a manter massa magra</li>
+          <li>Legumes e vegetais: ricos em micronutrientes e baixas calorias</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Estratégias Anti-Platô -->
+    <div class="card" onclick="toggleCard(this)">
+      <h3>⚡ Estratégias Anti-Platô</h3>
+      <div class="conteudo">
+        <ul>
+          <li>Variação de exercícios e intensidade</li>
+          <li>Ajuste de calorias conforme progresso</li>
+          <li>Treino em jejum em dias alternados (se apropriado)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 1. Alimentação Pré-Treino -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Alimentação Pré-Treino</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Carboidrato complexo 1–2h antes (batata-doce, aveia)</li>
+      <li>Proteína magra (ovo, frango)</li>
+      <li>Evitar gorduras pesadas e excesso de fibras</li>
+      <li>Hidratação: 300–500ml de água antes do treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 2. Alimentação Pós-Treino -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Alimentação Pós-Treino</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Proteína de rápida absorção (whey, ovos)</li>
+      <li>Carboidratos simples para reposição de glicogênio (banana, arroz branco)</li>
+      <li>Inclua vegetais para micronutrientes</li>
+      <li>Hidratação: repor líquidos e eletrólitos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 3. Hidratação para Atletas -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💧 Hidratação para Atletas</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Antes do treino: 500ml de água</li>
+      <li>Durante: 150–250ml a cada 20 min</li>
+      <li>Após: 1,5x o peso perdido em líquidos</li>
+      <li>Evite bebidas muito açucaradas durante treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 4. Alongamento Dinâmico -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🤸 Alongamento Dinâmico</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Movimentos ativos que aquecem o corpo</li>
+      <li>Ex.: rotações de braço, agachamento com extensão</li>
+      <li>Ideal antes de treinos intensos</li>
+      <li>Melhora amplitude de movimento e previne lesões</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 5. Alongamento Estático -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧘 Alongamento Estático</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Manter posição 20–60s por músculo</li>
+      <li>Ideal após treino para relaxamento muscular</li>
+      <li>Ex.: isquiotibiais, peitoral, tríceps</li>
+      <li>Ajuda a reduzir dores musculares tardias</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 6. Cardio Intervalado -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏃 Cardio Intervalado</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alterna alta intensidade e recuperação</li>
+      <li>Ex.: 30s sprint / 60s caminhada</li>
+      <li>Queima gordura mais eficiente que cardio contínuo</li>
+      <li>3–4x por semana, 15–30 min</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 7. Treino de Mobilidade -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🤸 Treino de Mobilidade</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Exercícios para articulações: quadril, ombro, tornozelo</li>
+      <li>Previne lesões e melhora performance</li>
+      <li>Inclua 5–10 min antes ou depois do treino</li>
+      <li>Ex.: círculos de quadril, rotações de ombro</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 8. Treino de Core -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💪 Treino de Core</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclui abdômen, lombar e oblíquos</li>
+      <li>Ex.: prancha, ponte, ab twists</li>
+      <li>Fortalece postura e estabilidade</li>
+      <li>2–3x por semana, 10–15 min</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 9. Alimentação Low Carb -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥩 Alimentação Low Carb</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Reduz ingestão de carboidratos refinados</li>
+      <li>Priorize vegetais, proteínas e gorduras saudáveis</li>
+      <li>Ajuda na perda de gordura e controle glicêmico</li>
+      <li>Evite cortes extremos que prejudiquem energia</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 10. Alimentação High Carb -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🍚 Alimentação High Carb</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Indicado para treinos de alta intensidade</li>
+      <li>Priorize carboidratos complexos (arroz integral, batata-doce)</li>
+      <li>Combine com proteínas para recuperação muscular</li>
+      <li>Evite açúcares simples em excesso</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 11. Probióticos -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🦠 Probióticos</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Melhora flora intestinal e digestão</li>
+      <li>Fortalece sistema imunológico</li>
+      <li>Presente em iogurtes e suplementos</li>
+      <li>Auxilia absorção de nutrientes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 12. Prevenção de Lesões -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚠ Prevenção de Lesões</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Aquecimento adequado antes do treino</li>
+      <li>Alongamento pós-treino</li>
+      <li>Fortalecimento de músculos estabilizadores</li>
+      <li>Evitar aumento abrupto de carga ou volume</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 13. Dieta Flexível -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Dieta Flexível</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Conta macros (proteína, carboidrato, gordura)</li>
+      <li>Permite alimentos “livres” com moderação</li>
+      <li>Facilita adesão a longo prazo</li>
+      <li>Evita sentimento de privação</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 14. Estratégias de Recuperação -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💆 Estratégias de Recuperação</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alongamento, massagem e foam roller</li>
+      <li>Banho quente ou crioterapia</li>
+      <li>Sono adequado (7–9h)</li>
+      <li>Hidratação e alimentação pós-treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 15. Alimentação Vegana -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌱 Alimentação Vegana</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Proteínas: leguminosas, tofu, tempeh</li>
+      <li>Suplementar B12, vitamina D e ômega-3</li>
+      <li>Combinar fontes para aminoácidos completos</li>
+      <li>Inclua frutas, vegetais e sementes variadas</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 16. Alimentação Vegetariana -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥬 Alimentação Vegetariana</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclui ovos, laticínios e leguminosas</li>
+      <li>Boa ingestão de proteínas e cálcio</li>
+      <li>Combinar com cereais integrais para aminoácidos completos</li>
+      <li>Hidratação adequada</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 17. Controle de Porções -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>📏 Controle de Porções</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Use pratos menores para enganar o cérebro</li>
+      <li>Evite repetir antes de 20 min</li>
+      <li>Meça alimentos com balança ou colheres</li>
+      <li>Leia rótulos para entender calorias e nutrientes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 18. Mindset Fitness -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧠 Mindset Fitness</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Defina metas claras e mensuráveis</li>
+      <li>Foque em consistência, não perfeição</li>
+      <li>Acompanhe progresso e ajuste estratégias</li>
+      <li>Aprenda a lidar com falhas e deslizes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 19. Nutrição Esportiva -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Nutrição Esportiva</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Balancear macronutrientes conforme treino</li>
+      <li>Inclua antioxidantes e eletrólitos</li>
+      <li>Suplementação se necessário (creatina, BCAA)</li>
+      <li>Hidratação antes, durante e após treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 20. Treino Funcional -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏋‍♂ Treino Funcional</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Movimentos que simulam atividades do dia a dia</li>
+      <li>Melhora coordenação e força global</li>
+      <li>Ex.: kettlebell swing, burpees, lunges</li>
+      <li>2–3x por semana, 20–40 min</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 21. HIIT -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚡ HIIT</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Treino intervalado de alta intensidade</li>
+      <li>Ex.: 30s sprint / 30s descanso</li>
+      <li>Queima gordura e melhora condicionamento</li>
+      <li>15–20 min é suficiente para iniciantes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 22. Treino de Resistência -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💪 Treino de Resistência</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alta repetição com baixa a média carga</li>
+      <li>Melhora resistência muscular</li>
+      <li>Ex.: 3–4 séries de 15–20 reps</li>
+      <li>Combine com cardio leve para condicionamento</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 23. Alimentação Anti-inflamatória -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Alimentação Anti-inflamatória</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua frutas vermelhas, cúrcuma, gengibre e peixes</li>
+      <li>Evite processados e açúcares refinados</li>
+      <li>Reduz dor e inflamação muscular</li>
+      <li>Auxilia recuperação pós-treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 24. Refeições Rápidas Saudáveis -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⏱ Refeições Rápidas Saudáveis</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Omelete com legumes</li>
+      <li>Salada de atum com grão-de-bico</li>
+      <li>Smoothie protéico</li>
+      <li>Sanduíche integral com peito de peru</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 25. Planejamento de Refeições -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🗓 Planejamento de Refeições</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Prepare refeições da semana no domingo</li>
+      <li>Use potes individuais para porções controladas</li>
+      <li>Inclua variedade de cores e nutrientes</li>
+      <li>Facilita adesão à dieta e evita escolhas ruins</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 26. Alimentação Rápida Fora de Casa -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🍔 Alimentação Fora de Casa</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Escolha grelhados em vez de frituras</li>
+      <li>Prefira saladas e legumes como acompanhamento</li>
+      <li>Evite molhos e caldas industrializadas</li>
+      <li>Hidrate-se antes da refeição</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 27. Controle de Açúcar -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🍬 Controle de Açúcar</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Evite refrigerantes e sucos industrializados</li>
+      <li>Prefira frutas e doces naturais</li>
+      <li>Leia rótulos para identificar açúcares escondidos</li>
+      <li>Redução gradual evita abstinência forte</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 28. Alimentação Anti-Estresse -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧘 Alimentação Anti-Estresse</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua alimentos ricos em magnésio (castanhas, espinafre)</li>
+      <li>Ômega-3 (peixes, linhaça)</li>
+      <li>Evite excesso de cafeína e açúcar</li>
+      <li>Hidratação adequada reduz ansiedade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 29. Estratégias para Comer Fora de Forma Saudável -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Comer Fora de Forma Saudável</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Prefira restaurantes com opções grelhadas e saladas</li>
+      <li>Divida porções grandes</li>
+      <li>Evite frituras e molhos industrializados</li>
+      <li>Hidrate-se antes e depois da refeição</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 30. Estratégias de Motivação -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🔥 Estratégias de Motivação</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Defina metas pequenas e alcançáveis</li>
+      <li>Use recompensas não alimentares</li>
+      <li>Acompanhe progresso com fotos e medidas</li>
+      <li>Treine com parceiros para manter consistência</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 31. Proteínas Vegetais -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌱 Proteínas Vegetais</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Feijão, lentilha, grão-de-bico, tofu</li>
+      <li>Combinar para obter aminoácidos completos</li>
+      <li>Boa opção para vegetarianos e veganos</li>
+      <li>Auxilia manutenção e ganho de massa muscular</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 32. Superalimentos -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💚 Superalimentos</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Ex.: chia, linhaça, spirulina, açaí</li>
+      <li>Ricos em antioxidantes, fibras e micronutrientes</li>
+      <li>Inclua em smoothies, iogurtes ou saladas</li>
+      <li>Auxilia saúde geral e imunidade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 33. Refeições Cetogênicas -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥓 Refeições Cetogênicas</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Baixo carboidrato, alto teor de gordura saudável</li>
+      <li>Inclua abacate, ovos, oleaginosas</li>
+      <li>Reduz insulina e auxilia perda de gordura</li>
+      <li>Evitar excesso de proteína que atrapalhe cetose</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 34. Refeições Paleo -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥩 Refeições Paleo</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Foco em alimentos naturais: carne, peixe, ovos, vegetais</li>
+      <li>Evitar industrializados, grãos e laticínios</li>
+      <li>Auxilia controle de peso e inflamação</li>
+      <li>Inclua frutas com moderação</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 35. Treino de Potência -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚡ Treino de Potência</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Movimentos explosivos: saltos, arremessos, sprints</li>
+      <li>Melhora velocidade e força máxima</li>
+      <li>Ideal para atletas e esportes de performance</li>
+      <li>3–4x por semana, séries curtas e intensas</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 36. Treino de Equilíbrio -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚖ Treino de Equilíbrio</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua exercícios unilaterais e instáveis</li>
+      <li>Ex.: agachamento com um pé, prancha lateral</li>
+      <li>Melhora postura e estabilidade articular</li>
+      <li>2–3x por semana, 10–15 min</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 37. Treino de Flexibilidade -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🤸‍♂ Treino de Flexibilidade</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alongamentos ativos e passivos</li>
+      <li>Ex.: yoga, pilates, stretching</li>
+      <li>Melhora amplitude de movimento e postura</li>
+      <li>Inclua 10–20 min em dias alternados</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 38. Treino de Alta Intensidade com Pesos -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏋 Alta Intensidade com Pesos</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Superséries e dropsets</li>
+      <li>Reduz tempo de treino e aumenta gasto calórico</li>
+      <li>Ideal para hipertrofia e definição</li>
+      <li>Inclua 3–4 exercícios grandes por sessão</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 39. Treino de Endurance -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏃 Treino de Endurance</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Cardio contínuo de 30–60 min</li>
+      <li>Corrida, bicicleta, natação</li>
+      <li>Melhora capacidade cardiovascular e resistência muscular</li>
+      <li>2–3x por semana</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 40. Treino de Recuperação Ativa -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💆 Treino de Recuperação Ativa</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Caminhada leve, mobilidade, yoga</li>
+      <li>Aumenta fluxo sanguíneo e acelera recuperação</li>
+      <li>Reduz dores musculares e rigidez</li>
+      <li>Inclua 20–30 min após treinos intensos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 41. Nutrição para Massa Magra -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💪 Nutrição Massa Magra</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alta ingestão de proteína (1,6–2,2g/kg)</li>
+      <li>Carboidratos complexos para energia</li>
+      <li>Gorduras saudáveis para hormônios</li>
+      <li>Divida refeições em 4–6 por dia</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 42. Nutrição para Perda de Gordura -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🔥 Nutrição Perda de Gordura</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Déficit calórico moderado (10–20%)</li>
+      <li>Proteína suficiente para preservar massa magra</li>
+      <li>Carboidratos em torno dos treinos</li>
+      <li>Inclua fibras para saciedade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 43. Jejum Intermitente Avançado -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⏳ Jejum Intermitente Avançado</h3>
+  <div class="conteudo">
+    <ul>
+      <li>20/4 ou OMAD (uma refeição por dia)</li>
+      <li>Evite excessos durante janela de alimentação</li>
+      <li>Monitorar energia e recuperação muscular</li>
+      <li>Combinar com treino em jejum leve, se tolerado</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 44. Mindful Eating Avançado -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧘 Mindful Eating Avançado</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Preste atenção na textura, sabor e aroma</li>
+      <li>Coma devagar, mastigando bem cada garfada</li>
+      <li>Reconheça sinais de fome real vs emocional</li>
+      <li>Evite comer por distração ou ansiedade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 45. Técnicas de Respiração -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌬 Técnicas de Respiração</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Respiração diafragmática para relaxamento</li>
+      <li>Respiração rítmica durante exercícios</li>
+      <li>Reduz estresse e melhora oxigenação</li>
+      <li>Inclua 5–10 min/dia em prática consciente</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 46. Saúde Mental e Exercício -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧠 Saúde Mental e Exercício</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Exercício reduz ansiedade e depressão</li>
+      <li>Libera endorfinas e melhora humor</li>
+      <li>Inclua cardio, força e mobilidade</li>
+      <li>Consistência é mais importante que intensidade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 47. Suplementação para Energia -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚡ Suplementação Energia</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Pré-treinos com cafeína (20–200mg)</li>
+      <li>Carboidratos de rápida absorção antes de treino intenso</li>
+      <li>BCAA para retardar fadiga muscular</li>
+      <li>Hidrate-se adequadamente antes e durante</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 48. Suplementação para Recuperação -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💊 Suplementação Recuperação</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Whey protein pós-treino</li>
+      <li>Glutamina para recuperação muscular</li>
+      <li>Omega-3 para reduzir inflamação</li>
+      <li>Eletrólitos para repor minerais</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 49. Controle de Estresse -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>😌 Controle de Estresse</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Exercícios de respiração e meditação</li>
+      <li>Sono adequado e rotina consistente</li>
+      <li>Alimentação equilibrada e anti-inflamatória</li>
+      <li>Atividades de lazer para relaxamento</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 50. Estratégias Anti-Deboche Alimentar -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🍽 Estratégias Anti-Deboche Alimentar</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Planeje refeições com antecedência</li>
+      <li>Inclua alimentos que promovam saciedade</li>
+      <li>Evite ficar longos períodos sem comer</li>
+      <li>Treine atenção plena na alimentação</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 51. Técnicas de Motivação Diária -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🔥 Motivação Diária</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Defina metas pequenas e alcançáveis</li>
+      <li>Mantenha um diário de progresso</li>
+      <li>Use recompensas não alimentares</li>
+      <li>Treine com parceiros ou grupos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 52. Planejamento Semanal de Treinos -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>📅 Planejamento Semanal</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alterne treinos de força e cardio</li>
+      <li>Inclua dias de recuperação ativa</li>
+      <li>Varie intensidade e volume</li>
+      <li>Evite sobrecarga em músculos cansados</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 53. Estratégias Anti-Fadiga -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💤 Estratégias Anti-Fadiga</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Durma 7–9 horas por noite</li>
+      <li>Alimentação balanceada e proteína suficiente</li>
+      <li>Hidratação constante</li>
+      <li>Treinos estruturados e progressivos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 54. Estratégias para Ganho de Massa -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💪 Ganho de Massa</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Treino de força 3–5x por semana</li>
+      <li>Consumo calórico acima do gasto (~10–20%)</li>
+      <li>Proteína 1,6–2,2g/kg/dia</li>
+      <li>Descanso adequado entre sessões</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 55. Estratégias para Definição Muscular -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🔥 Definição Muscular</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Déficit calórico moderado</li>
+      <li>Treino de força + cardio intervalado</li>
+      <li>Alta ingestão de proteína para preservar massa magra</li>
+      <li>Controle de carboidratos refinados</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 56. Estratégias de HIIT Avançado -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚡ HIIT Avançado</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Sprints curtos de alta intensidade</li>
+      <li>Intervalos mais curtos e controlados</li>
+      <li>Combine com exercícios de peso corporal</li>
+      <li>10–20 min por sessão, 2–3x por semana</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 57. Cardio em Jejum -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏃 Cardio em Jejum</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Realizado antes do café da manhã</li>
+      <li>Ajuda na queima de gordura, se bem tolerado</li>
+      <li>Evite intensidade máxima em iniciantes</li>
+      <li>Hidrate-se antes e após o treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 58. Técnicas de Respiração para Treino -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌬 Respiração no Treino</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Expire na fase de esforço</li>
+      <li>Inspire na fase de retorno</li>
+      <li>Respiração controlada melhora performance e estabilidade</li>
+      <li>Evite prender o ar em exercícios pesados</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 59. Estratégias de Hidratação Inteligente -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💧 Hidratação Inteligente</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Consuma água antes, durante e após treinos</li>
+      <li>Inclua eletrólitos em treinos longos</li>
+      <li>Monitore cor da urina como indicador</li>
+      <li>Evite bebidas açucaradas excessivas</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 60. Alimentação para Treinos Longos -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Alimentação Treinos Longos</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua carboidratos de digestão lenta</li>
+      <li>Proteína moderada para evitar fadiga</li>
+      <li>Hidrate-se constantemente</li>
+      <li>Evite refeições muito pesadas antes do treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 61. Estratégias de Alimentação Noturna -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌙 Alimentação Noturna</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Opte por refeições leves e ricas em proteína</li>
+      <li>Evite carboidratos simples antes de dormir</li>
+      <li>Inclua vegetais e gorduras saudáveis</li>
+      <li>Auxilia recuperação muscular durante o sono</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 62. Estratégias de Consistência -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>📌 Consistência</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Crie uma rotina de treinos e alimentação</li>
+      <li>Monitore pequenas vitórias diárias</li>
+      <li>Use lembretes e aplicativos para manter foco</li>
+      <li>Evite desistir por deslizes pontuais</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 63. Estratégias de Alimentação Fora de Casa -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🍴 Alimentação Fora de Casa</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Escolha grelhados e legumes sempre que possível</li>
+      <li>Evite frituras e molhos industrializados</li>
+      <li>Divida grandes porções em duas refeições</li>
+      <li>Hidrate-se antes de comer</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 64. Estratégias de Mindset Positivo -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧠 Mindset Positivo</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Visualize metas e conquistas diárias</li>
+      <li>Reforce pensamentos positivos</li>
+      <li>Aprenda com erros, não se culpe</li>
+      <li>Motivação vem da consistência, não da intensidade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 65. Estratégias de Preparação de Refeições -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥘 Preparação de Refeições</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Cozinhe grandes porções e divida em potes</li>
+      <li>Inclua proteína, carboidrato e vegetais em cada refeição</li>
+      <li>Evite congelar alimentos com muita água (vegetais frescos são melhores)</li>
+      <li>Use temperos naturais para sabor</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 66. Estratégias para Redução de Açúcar -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🍬 Redução de Açúcar</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Evite bebidas açucaradas e industrializadas</li>
+      <li>Prefira frutas in natura</li>
+      <li>Reduza gradualmente para evitar abstinência forte</li>
+      <li>Leia rótulos para identificar açúcares escondidos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 67. Estratégias Anti-Inflamação -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Alimentação Anti-Inflamatória</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua frutas vermelhas, cúrcuma, gengibre</li>
+      <li>Evite ultraprocessados e excesso de açúcar</li>
+      <li>Consuma gorduras saudáveis: abacate, azeite, oleaginosas</li>
+      <li>Hidrate-se bem para eliminar toxinas</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 68. Estratégias de Saúde Intestinal -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🦠 Saúde Intestinal</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua fibras solúveis e insolúveis</li>
+      <li>Probióticos naturais: iogurte, kefir, chucrute</li>
+      <li>Evite antibióticos desnecessários</li>
+      <li>Reduza excesso de açúcares e ultraprocessados</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 69. Estratégias de Proteína Vegetal Avançada -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌿 Proteínas Vegetais Avançadas</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Combine leguminosas + cereais para aminoácidos completos</li>
+      <li>Ex.: arroz + feijão, lentilha + quinoa</li>
+      <li>Use tofu ou tempeh em receitas diversas</li>
+      <li>Auxilia crescimento e manutenção muscular</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 70. Estratégias de Refeições Pré-Treino -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥪 Refeições Pré-Treino</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua carboidratos de rápida absorção</li>
+      <li>Proteína leve para sustentar músculos</li>
+      <li>Evite gorduras pesadas que retardam digestão</li>
+      <li>Comer 30–60 min antes do treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 71. Estratégias de Refeições Pós-Treino -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Refeições Pós-Treino</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua proteína de rápida absorção (ex.: whey)</li>
+      <li>Carboidratos complexos para reposição de glicogênio</li>
+      <li>Hidratar-se imediatamente após o treino</li>
+      <li>Adicionar vegetais para vitaminas e minerais</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 72. Estratégias de Mindset Competitivo -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏆 Mindset Competitivo</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Visualize vitórias e metas concretas</li>
+      <li>Treine disciplina acima da motivação</li>
+      <li>Aprenda com erros e ajustes</li>
+      <li>Mantenha consistência mesmo em dias difíceis</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 73. Estratégias para Treino Matinal -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌅 Treino Matinal</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Ativa metabolismo e disposição para o dia</li>
+      <li>Inclua aquecimento leve</li>
+      <li>Combine força e cardio para máxima eficiência</li>
+      <li>Hidrate-se antes do treino</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 74. Estratégias para Treino Noturno -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌙 Treino Noturno</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Evite treinos muito intensos perto do sono</li>
+      <li>Inclua relaxamento e alongamento após treino</li>
+      <li>Prefira refeições leves pós-treino</li>
+      <li>Use iluminação adequada e música relaxante</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 75. Estratégias de Recuperação Muscular -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💆 Recuperação Muscular</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alongamentos e mobilidade após treinos</li>
+      <li>Massagem, rolo de espuma ou liberação miofascial</li>
+      <li>Sono de qualidade 7–9h</li>
+      <li>Alimentação rica em proteína e antioxidantes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 76. Estratégias de Performance Cognitiva -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧠 Performance Cognitiva</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Durma adequadamente e mantenha sono regular</li>
+      <li>Inclua ômega-3 e antioxidantes na dieta</li>
+      <li>Treine o cérebro: leitura, lógica, meditação</li>
+      <li>Hidrate-se e mantenha equilíbrio hormonal</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 77. Estratégias de Alimentação Anti-Inflamatória Avançada -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥗 Anti-Inflamatória Avançada</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua cúrcuma, gengibre, alho, frutas vermelhas</li>
+      <li>Reduza açúcar, álcool e ultraprocessados</li>
+      <li>Consumir gorduras saudáveis: azeite, abacate, oleaginosas</li>
+      <li>Evite excesso de carne processada</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 78. Estratégias de Detox Natural -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💧 Detox Natural</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Água morna com limão ao acordar</li>
+      <li>Chás antioxidantes: chá verde, hibisco</li>
+      <li>Frutas e vegetais ricos em fibras</li>
+      <li>Evitar excesso de industrializados</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 79. Estratégias de Mindset de Longo Prazo -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⏳ Mindset de Longo Prazo</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Foque em hábitos, não apenas resultados imediatos</li>
+      <li>Planeje metas trimestrais e anuais</li>
+      <li>Monitore progresso regularmente</li>
+      <li>Aprenda a ajustar sem se frustrar</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 80. Estratégias de Social Support -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🤝 Suporte Social</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Treine com amigos ou grupos</li>
+      <li>Compartilhe metas e progresso</li>
+      <li>Participe de comunidades online ou presenciais</li>
+      <li>Use suporte para manter motivação e disciplina</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 81. Hidração Pós-Treino -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💧 Hidratação Pós-Treino</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Reponha líquidos perdidos durante o treino</li>
+      <li>Água ou isotônicos naturais</li>
+      <li>Evite bebidas açucaradas em excesso</li>
+      <li>Incluir pequenas porções de eletrólitos se treino intenso</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 82. Cardio de Baixa Intensidade -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏃 Cardio de Baixa Intensidade</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Caminhada, bicicleta leve ou natação</li>
+      <li>30–60 minutos, 3–5x por semana</li>
+      <li>Auxilia na queima de gordura e condicionamento</li>
+      <li>Menor impacto nas articulações</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 83. Cardio Intervalado -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚡ Cardio Intervalado</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Combina sprints curtos com períodos de recuperação</li>
+      <li>Melhora capacidade cardiovascular rapidamente</li>
+      <li>Queima gordura de forma eficiente</li>
+      <li>2–3x por semana, 15–30 minutos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 84. Treino de Mobilidade -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🤸 Treino de Mobilidade</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Inclua rotações de articulações, alongamentos dinâmicos</li>
+      <li>Melhora amplitude de movimento</li>
+      <li>Reduz risco de lesões</li>
+      <li>5–10 min antes de treinos intensos</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 85. Treino Funcional -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🏋‍♀ Treino Funcional</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Movimentos que imitam atividades do dia a dia</li>
+      <li>Ex.: agachamento, levantamento terra, pranchas</li>
+      <li>Melhora força, equilíbrio e coordenação</li>
+      <li>2–3x por semana</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 86. Treino de Core -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧱 Treino de Core</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Fortalece abdômen, lombar e quadril</li>
+      <li>Ex.: prancha, ponte, elevação de pernas</li>
+      <li>Melhora postura e estabilidade</li>
+      <li>Inclua 3–4x por semana</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 87. Treino de Flexibilidade -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧘‍♀ Treino de Flexibilidade</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alongamento estático após treino</li>
+      <li>Yoga ou Pilates</li>
+      <li>Melhora amplitude de movimento e postura</li>
+      <li>Reduz tensão muscular e estresse</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 88. Planejamento de Refeições -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🗓 Planejamento de Refeições</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Prepare refeições semanais antecipadamente</li>
+      <li>Evita escolhas impulsivas e ultraprocessados</li>
+      <li>Inclua proteína, carboidrato e vegetais em cada refeição</li>
+      <li>Monitore calorias e macros se necessário</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 89. Alimentação Consciente -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧠 Alimentação Consciente</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Comer devagar e apreciar cada garfada</li>
+      <li>Perceber sinais de fome e saciedade</li>
+      <li>Evita comer emocionalmente</li>
+      <li>Melhora digestão e satisfação</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 90. Estratégias Anti-Stress -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🧘 Estratégias Anti-Stress</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Meditação diária de 5–15 minutos</li>
+      <li>Respiração profunda e consciente</li>
+      <li>Exercícios leves como caminhada ou yoga</li>
+      <li>Evitar sobrecarga de trabalho e multitarefas</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 91. Alimentação Low Carb -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥩 Alimentação Low Carb</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Redução de carboidratos refinados</li>
+      <li>Incluir proteínas e gorduras saudáveis</li>
+      <li>Auxilia perda de gordura corporal</li>
+      <li>Não eliminar fibras e vegetais</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 92. Alimentação Cetogênica -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🥓 Alimentação Cetogênica</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alta em gorduras boas, moderada proteína, baixa carbos</li>
+      <li>Promove cetose e queima de gordura</li>
+      <li>Evitar ultraprocessados e açúcares</li>
+      <li>Monitorar eletrólitos e vitaminas</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 93. Alimentação Plant-Based -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌱 Alimentação Plant-Based</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Foco em vegetais, frutas, grãos integrais, leguminosas</li>
+      <li>Evita produtos de origem animal</li>
+      <li>Rica em fibras e antioxidantes</li>
+      <li>Auxilia saúde cardiovascular e digestiva</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 94. Suplementação de Vitaminas -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>💊 Suplementação de Vitaminas</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Vitamina D, C e complexo B</li>
+      <li>Suporte imunológico e energético</li>
+      <li>Tomar conforme recomendação profissional</li>
+      <li>Evitar excesso sem orientação médica</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 95. Controle de Peso -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>⚖ Controle de Peso</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Monitore calorias e macros se necessário</li>
+      <li>Use aplicativos ou diário alimentar</li>
+      <li>Pesagem semanal suficiente, evite obsessão diária</li>
+      <li>Combine dieta equilibrada + exercícios</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 96. Controle de Medidas -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>📏 Controle de Medidas</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Tire medidas corporais a cada 2–4 semanas</li>
+      <li>Acompanhe cintura, quadril, braços, pernas</li>
+      <li>Mais eficiente que apenas se basear no peso</li>
+      <li>Monitore progresso de composição corporal</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 97. Avaliação Física Regular -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🩺 Avaliação Física Regular</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Exames laboratoriais anuais</li>
+      <li>Avaliação de composição corporal e força</li>
+      <li>Monitora saúde e adapta treinos</li>
+      <li>Detecta deficiências precocemente</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 98. Respiração Correta -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌬 Respiração Correta</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Respirar profundamente durante exercícios</li>
+      <li>Evita fadiga prematura e melhora desempenho</li>
+      <li>Exercícios de respiração para relaxamento</li>
+      <li>Inclua respiração diafragmática em meditação</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 99. Alongamento Matinal -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>☀ Alongamento Matinal</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Rotina leve ao acordar para ativar corpo</li>
+      <li>Inclua pescoço, coluna, quadris e pernas</li>
+      <li>5–10 minutos são suficientes</li>
+      <li>Melhora postura e disposição para o dia</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 100. Alongamento Noturno -->
+<div class="card" onclick="toggleCard(this)">
+  <h3>🌙 Alongamento Noturno</h3>
+  <div class="conteudo">
+    <ul>
+      <li>Alongamentos leves antes de dormir</li>
+      <li>Auxilia relaxamento muscular e mental</li>
+      <li>Reduz tensões acumuladas no dia</li>
+      <li>Inclua respiração profunda e lenta</li>
+    </ul>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<footer>
+  <p>Guia para Perder Peso - Todos os direitos reservados © 2025</p>
+</footer>
+
+<script>
+// Abre/fecha cards do conteúdo premium
+function toggleCard(card) {
+  if (!document.getElementById('premiumContent').classList.contains('liberado')) {
+    alert("🔒 Acesse o Premium com a senha para abrir este conteúdo!");
+    return;
+  }
+  card.classList.toggle('active');
+}
+
+// Copiar chave PIX
+function copyPix() {
+  const pixKey = document.getElementById('pixKey').innerText;
+  navigator.clipboard.writeText(pixKey).then(() => {
+    const tooltip = document.getElementById('tooltip');
+    tooltip.style.visibility = 'visible';
+    tooltip.style.opacity = '1';
+    setTimeout(() => {
+      tooltip.style.opacity = '0';
+      tooltip.style.visibility = 'hidden';
+    }, 1500);
+  });
+}
+
+// Liberar conteúdo premium após senha
+function liberarPremium() {
+  const senha = document.getElementById('senha').value.trim();
+  if(senha === "112233"){ // substitua pela senha real
+    alert("✅ Acesso Premium liberado!");
+    document.getElementById('premiumContent').classList.add('liberado');
+    document.getElementById('premiumContent').scrollIntoView({behavior: "smooth"});
+  } else {
+    alert("❌ Senha incorreta!");
+  }
+}
+</script>
+
+</body>
+</html>
